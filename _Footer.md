@@ -1,0 +1,1 @@
+https://partner.microsoft.com/en-US/training/assets/collection/featured-training-for-exam-sc-200#/
